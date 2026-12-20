@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# Generated artifacts (large binaries; commit small results JSON + README assets)
+artifacts/
+data/
+*.pt
+*.npz

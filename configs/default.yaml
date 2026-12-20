@@ -1,0 +1,33 @@
+grid_n: 64
+k_max: 32
+seed: 42
+
+data:
+  n_train_per_family: 2000   # 6 ID families -> 12,000 training drums
+  n_val_per_family: 120      # 720 val drums
+  n_test_per_family: 150     # 900 ID test drums
+  n_ood_per_family: 100      # 4 OOD families -> 400 OOD test drums
+
+detnet:
+  epochs: 30
+  batch_size: 64
+  lr: 4.0e-4
+  base_channels: 32
+
+ot_cfm:
+  epochs: 40
+  batch_size: 64
+  lr: 3.5e-4
+  base_channels: 32
+  ch_mults: [1, 2, 3, 4]
+  cfg_drop_prob: 0.10
+  ema_decay: 0.995
+  boundary_boost: 0.35
+
+sampling:
+  n_steps: 32
+  cfg_scale: 1.5
+  guidance_start: 0.60
+  guidance_every: 2
+  guidance_step: 0.025
+  post_refine_iters: 25

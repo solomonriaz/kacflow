@@ -1,0 +1,2051 @@
+{
+  "meta": {
+    "grid_n": 64,
+    "k_max": 32,
+    "n_train": 12000,
+    "detnet_params": 2765166,
+    "ot_cfm_params": 3900174,
+    "detnet_train_seconds": 1984.6572924170177,
+    "ot_cfm_train_seconds": 1983.541745249997,
+    "cfg_scale": 1.5,
+    "n_steps": 32,
+    "post_refine_iters": 25,
+    "device": "mps"
+  },
+  "pde_verification": {
+    "gfck_circle_convergence": [
+      {
+        "n": 48,
+        "dx": 0.0625,
+        "n_interior": 256,
+        "time_ms": 19.111707981210202,
+        "lam1_rel_err": 0.0014425056850131586,
+        "mean_rel_err_20": 0.037241161062966294,
+        "max_rel_err_20": 0.06989198185009639
+      },
+      {
+        "n": 64,
+        "dx": 0.046875,
+        "n_interior": 460,
+        "time_ms": 8.567332988604903,
+        "lam1_rel_err": 0.0021332940577726217,
+        "mean_rel_err_20": 0.022467917613054143,
+        "max_rel_err_20": 0.04120968541620224
+      },
+      {
+        "n": 96,
+        "dx": 0.03125,
+        "n_interior": 1020,
+        "time_ms": 19.775125023443252,
+        "lam1_rel_err": 0.0003197160248589214,
+        "mean_rel_err_20": 0.009418887195486243,
+        "max_rel_err_20": 0.017857328004286015
+      },
+      {
+        "n": 128,
+        "dx": 0.0234375,
+        "n_interior": 1828,
+        "time_ms": 25.677333993371576,
+        "lam1_rel_err": 0.0006034831555544182,
+        "mean_rel_err_20": 0.005740538527359578,
+        "max_rel_err_20": 0.0105486967941545
+      }
+    ],
+    "gfck_empirical_order": 1.9686084284089478,
+    "p2_fem_convergence": [
+      {
+        "subdiv": 6,
+        "square_lam1_rel": 0.0006329236610247047,
+        "square_max8_rel": 0.019819297203410198,
+        "triangle_lam1_rel": 0.003086388091816587,
+        "triangle_max8_rel": 0.0697636564813384
+      },
+      {
+        "subdiv": 10,
+        "square_lam1_rel": 8.486456648889025e-05,
+        "square_max8_rel": 0.0030325671571240042,
+        "triangle_lam1_rel": 0.00042987248917011835,
+        "triangle_max8_rel": 0.011097157561952021
+      },
+      {
+        "subdiv": 14,
+        "square_lam1_rel": 2.2307272822974344e-05,
+        "square_max8_rel": 0.0008328705776589862,
+        "triangle_lam1_rel": 0.00011435975583679435,
+        "triangle_max8_rel": 0.0031699418857768697
+      }
+    ],
+    "p2_square_empirical_order": 3.9483600888485433,
+    "hf_gradient_max_rel_err": 4.850223893681259e-09,
+    "hf_gradient_mean_rel_err": 2.8708388490651424e-09,
+    "gww": {
+      "dirichlet_max_rel_diff_20": 3.122380550211449e-15,
+      "neumann_max_rel_diff_20": 1.639306708362305e-14,
+      "driscoll_lam1_estimate": 2.5436814345089416,
+      "dirichlet_first_8": [
+        10.174725738035766,
+        14.64620358308823,
+        20.749132896871114,
+        26.169908919935438,
+        29.042565958974812,
+        36.8782883987923,
+        42.44247892823434,
+        46.21570821225223
+      ],
+      "o2_iou_unit_area": 0.7229601518026565,
+      "robin_sweep": [
+        {
+          "beta": 0.05,
+          "max_rel_diff": 0.021433614719861042,
+          "mean_rel_diff": 0.006236451591567371,
+          "lam1_a": 0.14351516436062733,
+          "lam1_b": 0.14321683886250425
+        },
+        {
+          "beta": 0.25,
+          "max_rel_diff": 0.07487593841964515,
+          "mean_rel_diff": 0.02354323887456923,
+          "lam1_a": 0.6700029093268287,
+          "lam1_b": 0.664154443247701
+        },
+        {
+          "beta": 0.5,
+          "max_rel_diff": 0.10006080539160864,
+          "mean_rel_diff": 0.03560215354667792,
+          "lam1_a": 1.2455338632444581,
+          "lam1_b": 1.228465812672127
+        },
+        {
+          "beta": 1.0,
+          "max_rel_diff": 0.09971861427537908,
+          "mean_rel_diff": 0.04488379457155397,
+          "lam1_a": 2.202192485333271,
+          "lam1_b": 2.1632536621118117
+        },
+        {
+          "beta": 2.0,
+          "max_rel_diff": 0.0799964388905441,
+          "mean_rel_diff": 0.04538842911182651,
+          "lam1_a": 3.6136111838231657,
+          "lam1_b": 3.5464165966636085
+        },
+        {
+          "beta": 5.0,
+          "max_rel_diff": 0.08025724459481003,
+          "mean_rel_diff": 0.0324001813437766,
+          "lam1_a": 5.927839305304766,
+          "lam1_b": 5.83412933312711
+        },
+        {
+          "beta": 10.0,
+          "max_rel_diff": 0.061865077100555534,
+          "mean_rel_diff": 0.027017496507419646,
+          "lam1_a": 7.521319699033698,
+          "lam1_b": 7.432898049939069
+        },
+        {
+          "beta": 50.0,
+          "max_rel_diff": 0.018176543414438667,
+          "mean_rel_diff": 0.007521467763649799,
+          "lam1_a": 9.509848479974766,
+          "lam1_b": 9.476228830532772
+        }
+      ],
+      "ldos_min_rel_mismatch": 0.44527739185968407
+    }
+  },
+  "collisions": [
+    {
+      "i": 2676,
+      "j": 10039,
+      "family_i": "capsule_arch",
+      "family_j": "annulus_hole",
+      "cross_topology": true,
+      "mean_rel_spec_diff": 0.018424858696185407,
+      "max_rel_spec_diff": 0.0835550358331934,
+      "o2_iou": 0.40902021772939345,
+      "shape_gap": 0.5909797822706065,
+      "collision_score": 32.07513240755329,
+      "angle_deg": 169.99999999999997,
+      "flip": true
+    },
+    {
+      "i": 7137,
+      "j": 8257,
+      "family_i": "capsule_arch",
+      "family_j": "annulus_hole",
+      "cross_topology": true,
+      "mean_rel_spec_diff": 0.01832172985406387,
+      "max_rel_spec_diff": 0.04815951367229284,
+      "o2_iou": 0.48697068403908794,
+      "shape_gap": 0.5130293159609121,
+      "collision_score": 28.00113963295442,
+      "angle_deg": 177.25828500229073,
+      "flip": true
+    },
+    {
+      "i": 451,
+      "j": 4451,
+      "family_i": "capsule_arch",
+      "family_j": "annulus_hole",
+      "cross_topology": true,
+      "mean_rel_spec_diff": 0.017284087867645934,
+      "max_rel_spec_diff": 0.062015574422460855,
+      "o2_iou": 0.5944055944055944,
+      "shape_gap": 0.4055944055944056,
+      "collision_score": 23.466347122293758,
+      "angle_deg": 174.72135954999578,
+      "flip": false
+    },
+    {
+      "i": 1907,
+      "j": 10073,
+      "family_i": "annulus_hole",
+      "family_j": "nonconvex_polygon",
+      "cross_topology": true,
+      "mean_rel_spec_diff": 0.01733067467839122,
+      "max_rel_spec_diff": 0.0543314199564165,
+      "o2_iou": 0.6031468531468531,
+      "shape_gap": 0.3968531468531469,
+      "collision_score": 22.898886178272328,
+      "angle_deg": 339.99999999999994,
+      "flip": true
+    },
+    {
+      "i": 310,
+      "j": 3113,
+      "family_i": "capsule_arch",
+      "family_j": "annulus_hole",
+      "cross_topology": true,
+      "mean_rel_spec_diff": 0.018427179279127587,
+      "max_rel_spec_diff": 0.0848317719022162,
+      "o2_iou": 0.5982300884955752,
+      "shape_gap": 0.40176991150442476,
+      "collision_score": 21.80311513870755,
+      "angle_deg": 176.07579930920215,
+      "flip": false
+    },
+    {
+      "i": 2515,
+      "j": 10073,
+      "family_i": "annulus_hole",
+      "family_j": "nonconvex_polygon",
+      "cross_topology": true,
+      "mean_rel_spec_diff": 0.018017176797389175,
+      "max_rel_spec_diff": 0.053831107684334925,
+      "o2_iou": 0.6254416961130742,
+      "shape_gap": 0.3745583038869258,
+      "collision_score": 20.788956455220116,
+      "angle_deg": 351.4509417288094,
+      "flip": true
+    }
+  ],
+  "splits": {
+    "id_test": {
+      "weyl": {
+        "n": 144,
+        "area_mae": 0.19113337824155344,
+        "perim_mae": 3.852165092591144,
+        "iso_mae": 0.4825783783490232
+      },
+      "retrieval_knn": {
+        "n": 144,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 0.8185416860520508,
+        "spec_median_rel_pct": 0.804132457488915,
+        "spec_max_rel_pct": 2.7110676020875695,
+        "spec_extrap_rel_pct": NaN,
+        "o2_iou_mean": 0.9218700169315276,
+        "o2_iou_median": 0.9483870967741935,
+        "o2_chamfer_mean": 0.0233123165259312,
+        "perim_mae": 0.035206289498603306,
+        "iso_mae": 0.010076780747359647,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.9325279913941475,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8350439493976825,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.9332998808488425,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9603893986300723,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8739862726653594,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9959726086530614,
+            "genus_acc": 1.0
+          }
+        },
+        "infer_ms_per_drum": 0.12622974302050555
+      },
+      "detnet": {
+        "n": 144,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 5.517371685663206,
+        "spec_median_rel_pct": 4.150278284254133,
+        "spec_max_rel_pct": 10.045815871415089,
+        "spec_extrap_rel_pct": NaN,
+        "o2_iou_mean": 0.902397212255938,
+        "o2_iou_median": 0.9188632729211087,
+        "o2_chamfer_mean": 0.029331934668173482,
+        "perim_mae": 0.14770441231773385,
+        "iso_mae": 0.06396713207508817,
+        "genus_acc": 0.9930555555555556,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.8864866479167786,
+            "genus_acc": 0.9583333333333334
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8225898055648417,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.915263651179049,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.950532346797404,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8723338861517558,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9671769359257986,
+            "genus_acc": 1.0
+          }
+        },
+        "infer_ms_per_drum": 16.05187037502118
+      },
+      "detnet_hf_refine": {
+        "n": 144,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 0.4278517848715125,
+        "spec_median_rel_pct": 0.30714224131635415,
+        "spec_max_rel_pct": 1.3563610529486594,
+        "spec_extrap_rel_pct": NaN,
+        "o2_iou_mean": 0.9165168454053634,
+        "o2_iou_median": 0.9368328381203918,
+        "o2_chamfer_mean": 0.024902712673773468,
+        "perim_mae": 0.09814756282344335,
+        "iso_mae": 0.0272761040702834,
+        "genus_acc": 0.9930555555555556,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.911789383106837,
+            "genus_acc": 0.9583333333333334
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8281602111130147,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.9236671203701933,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9670105916595233,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.881122733827549,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9873510323550629,
+            "genus_acc": 1.0
+          }
+        },
+        "infer_ms_per_drum": 389.24964728479
+      },
+      "ot_cfm_cfg1": {
+        "n": 144,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 2.4239827800353537,
+        "spec_median_rel_pct": 2.1632718836514466,
+        "spec_max_rel_pct": 7.343427766280147,
+        "spec_extrap_rel_pct": NaN,
+        "o2_iou_mean": 0.865761464280142,
+        "o2_iou_median": 0.8927443609022556,
+        "o2_chamfer_mean": 0.03849925425874465,
+        "perim_mae": 0.09179396803231622,
+        "iso_mae": 0.02561683551416745,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.8281727697254876,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.7520900264230148,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.8787797884196767,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9417372603394053,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8314564890544011,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9623324517188667,
+            "genus_acc": 1.0
+          }
+        },
+        "infer_ms_per_drum": 70.17831279154052
+      },
+      "ot_cfm": {
+        "n": 144,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 2.319559962831875,
+        "spec_median_rel_pct": 2.0356664631691634,
+        "spec_max_rel_pct": 7.125399769859546,
+        "spec_extrap_rel_pct": NaN,
+        "o2_iou_mean": 0.8738454219688961,
+        "o2_iou_median": 0.8973241382872935,
+        "o2_chamfer_mean": 0.036446902814442135,
+        "perim_mae": 0.08139059727685463,
+        "iso_mae": 0.019996020127233217,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.8276572958497942,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.7669563401818866,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.8911785840109557,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.943688146000261,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8429215737684007,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9706705920020787,
+            "genus_acc": 1.0
+          }
+        },
+        "infer_ms_per_drum": 91.26537789577722
+      },
+      "hf_cfm": {
+        "n": 144,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 0.5352418915000222,
+        "spec_median_rel_pct": 0.4942118804176039,
+        "spec_max_rel_pct": 1.737396079540264,
+        "spec_extrap_rel_pct": NaN,
+        "o2_iou_mean": 0.8887035954789341,
+        "o2_iou_median": 0.9116718266253869,
+        "o2_chamfer_mean": 0.03280614137777537,
+        "perim_mae": 0.0564603527572065,
+        "iso_mae": 0.014121204155307562,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.8775534262456656,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.7803635063169394,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.891988537364958,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.950500085597287,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8511459431584166,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9806700741903379,
+            "genus_acc": 1.0
+          }
+        },
+        "infer_ms_per_drum": 515.9766429448306
+      }
+    },
+    "ood_test": {
+      "weyl": {
+        "n": 80,
+        "area_mae": 0.18689178155136008,
+        "perim_mae": 4.021560971360669,
+        "iso_mae": 0.3493976296188908
+      },
+      "retrieval_knn": {
+        "n": 80,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 2.638167219670825,
+        "spec_median_rel_pct": 2.7810839346164737,
+        "spec_max_rel_pct": 12.263392198967189,
+        "spec_extrap_rel_pct": NaN,
+        "o2_iou_mean": 0.6490900331855578,
+        "o2_iou_median": 0.6449905327761818,
+        "o2_chamfer_mean": 0.09064812869189799,
+        "perim_mae": 0.12154804718677385,
+        "iso_mae": 0.024261036696912923,
+        "genus_acc": 0.625,
+        "per_family": {
+          "cross_plus": {
+            "o2_iou": 0.5823554086419374,
+            "genus_acc": 0.75
+          },
+          "dumbbell": {
+            "o2_iou": 0.6587993318972817,
+            "genus_acc": 0.75
+          },
+          "l_shape": {
+            "o2_iou": 0.7076763054494785,
+            "genus_acc": 1.0
+          },
+          "two_hole": {
+            "o2_iou": 0.6475290867535338,
+            "genus_acc": 0.0
+          }
+        },
+        "infer_ms_per_drum": 0.12868593767052516
+      },
+      "detnet": {
+        "n": 80,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 10.992878664355938,
+        "spec_median_rel_pct": 10.310155444992056,
+        "spec_max_rel_pct": 26.913735370858184,
+        "spec_extrap_rel_pct": NaN,
+        "o2_iou_mean": 0.6857696961144795,
+        "o2_iou_median": 0.6687473493219047,
+        "o2_chamfer_mean": 0.08424521477453122,
+        "perim_mae": 0.4781657636057245,
+        "iso_mae": 0.16877637988591157,
+        "genus_acc": 0.675,
+        "per_family": {
+          "cross_plus": {
+            "o2_iou": 0.6641949445326524,
+            "genus_acc": 0.75
+          },
+          "dumbbell": {
+            "o2_iou": 0.7068375012226794,
+            "genus_acc": 0.95
+          },
+          "l_shape": {
+            "o2_iou": 0.7477566843177674,
+            "genus_acc": 1.0
+          },
+          "two_hole": {
+            "o2_iou": 0.6242896543848186,
+            "genus_acc": 0.0
+          }
+        },
+        "infer_ms_per_drum": 1.033943225047551
+      },
+      "detnet_hf_refine": {
+        "n": 80,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 1.8311976063183206,
+        "spec_median_rel_pct": 1.709590279299688,
+        "spec_max_rel_pct": 6.683304320785896,
+        "spec_extrap_rel_pct": NaN,
+        "o2_iou_mean": 0.6746538388798053,
+        "o2_iou_median": 0.6517791251969604,
+        "o2_chamfer_mean": 0.08050639194768054,
+        "perim_mae": 0.29250124262638943,
+        "iso_mae": 0.0520157728614552,
+        "genus_acc": 0.675,
+        "per_family": {
+          "cross_plus": {
+            "o2_iou": 0.6320593006683082,
+            "genus_acc": 0.75
+          },
+          "dumbbell": {
+            "o2_iou": 0.7220775779676126,
+            "genus_acc": 0.95
+          },
+          "l_shape": {
+            "o2_iou": 0.7494580288972457,
+            "genus_acc": 1.0
+          },
+          "two_hole": {
+            "o2_iou": 0.5950204479860549,
+            "genus_acc": 0.0
+          }
+        },
+        "infer_ms_per_drum": 340.4608260374516
+      },
+      "ot_cfm_cfg1": {
+        "n": 80,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 4.884332612852347,
+        "spec_median_rel_pct": 4.456395485061283,
+        "spec_max_rel_pct": 19.22136173436527,
+        "spec_extrap_rel_pct": NaN,
+        "o2_iou_mean": 0.6416179602760557,
+        "o2_iou_median": 0.6395227304114198,
+        "o2_chamfer_mean": 0.08995118153103251,
+        "perim_mae": 0.3127214022725273,
+        "iso_mae": 0.06798599334889688,
+        "genus_acc": 0.5,
+        "per_family": {
+          "cross_plus": {
+            "o2_iou": 0.6181232450597701,
+            "genus_acc": 0.45
+          },
+          "dumbbell": {
+            "o2_iou": 0.6496554426404954,
+            "genus_acc": 0.75
+          },
+          "l_shape": {
+            "o2_iou": 0.6806231347158322,
+            "genus_acc": 0.8
+          },
+          "two_hole": {
+            "o2_iou": 0.6180700186881251,
+            "genus_acc": 0.0
+          }
+        },
+        "infer_ms_per_drum": 45.0067421872518
+      },
+      "ot_cfm": {
+        "n": 80,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 4.742027091134226,
+        "spec_median_rel_pct": 4.202543110836675,
+        "spec_max_rel_pct": 19.21681283082822,
+        "spec_extrap_rel_pct": NaN,
+        "o2_iou_mean": 0.6328938166124265,
+        "o2_iou_median": 0.6311475409836065,
+        "o2_chamfer_mean": 0.09117805208306343,
+        "perim_mae": 0.29523937307220804,
+        "iso_mae": 0.05822724867822895,
+        "genus_acc": 0.55,
+        "per_family": {
+          "cross_plus": {
+            "o2_iou": 0.6051035588828395,
+            "genus_acc": 0.55
+          },
+          "dumbbell": {
+            "o2_iou": 0.6631704194576618,
+            "genus_acc": 0.8
+          },
+          "l_shape": {
+            "o2_iou": 0.6700346016505803,
+            "genus_acc": 0.85
+          },
+          "two_hole": {
+            "o2_iou": 0.5932666864586243,
+            "genus_acc": 0.0
+          }
+        },
+        "infer_ms_per_drum": 91.51179687469266
+      },
+      "hf_cfm": {
+        "n": 80,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 1.7249753530445622,
+        "spec_median_rel_pct": 1.775380512122836,
+        "spec_max_rel_pct": 6.63992515080712,
+        "spec_extrap_rel_pct": NaN,
+        "o2_iou_mean": 0.6490089784573698,
+        "o2_iou_median": 0.6344501965295752,
+        "o2_chamfer_mean": 0.0872405867147396,
+        "perim_mae": 0.31193504900244695,
+        "iso_mae": 0.04880223199368638,
+        "genus_acc": 0.5375,
+        "per_family": {
+          "cross_plus": {
+            "o2_iou": 0.6192669811341583,
+            "genus_acc": 0.45
+          },
+          "dumbbell": {
+            "o2_iou": 0.6824470262285394,
+            "genus_acc": 0.8
+          },
+          "l_shape": {
+            "o2_iou": 0.6929570875969092,
+            "genus_acc": 0.9
+          },
+          "two_hole": {
+            "o2_iou": 0.6013648188698719,
+            "genus_acc": 0.0
+          }
+        },
+        "infer_ms_per_drum": 496.7336010377039
+      }
+    }
+  },
+  "overtone_ablation": {
+    "5": {
+      "weyl": {
+        "n": 72,
+        "area_mae": 0.8459574511190175,
+        "perim_mae": 8.625613478127212,
+        "iso_mae": 0.36566289927801315
+      },
+      "retrieval_knn": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 0.698597079370436,
+        "spec_median_rel_pct": 0.5834994021354435,
+        "spec_max_rel_pct": 1.348744736688857,
+        "spec_extrap_rel_pct": 1.174243796615967,
+        "o2_iou_mean": 0.9077140734057699,
+        "o2_iou_median": 0.9167532755940484,
+        "o2_chamfer_mean": 0.026559687915599213,
+        "perim_mae": 0.044837330169315674,
+        "iso_mae": 0.012401844512891905,
+        "genus_acc": 0.9861111111111112,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.9016945610664754,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.812773541312744,
+            "genus_acc": 0.9166666666666666
+          },
+          "convex_polygon": {
+            "o2_iou": 0.922964899851146,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9428588608399582,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8712799118114196,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9947126655528759,
+            "genus_acc": 1.0
+          }
+        }
+      },
+      "detnet": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 7.078052449283279,
+        "spec_median_rel_pct": 5.312582157606081,
+        "spec_max_rel_pct": 9.844706988612245,
+        "spec_extrap_rel_pct": 5.285985837201317,
+        "o2_iou_mean": 0.8903274467201149,
+        "o2_iou_median": 0.9163255025678023,
+        "o2_chamfer_mean": 0.032154296497334506,
+        "perim_mae": 0.13996720524154066,
+        "iso_mae": 0.0647558732093202,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.8780885650994391,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.797620403880633,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.9152176542538863,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9311313677456173,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8703845992280358,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9495220901130782,
+            "genus_acc": 1.0
+          }
+        }
+      },
+      "ot_cfm": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 2.8342549712347864,
+        "spec_median_rel_pct": 2.068711893943374,
+        "spec_max_rel_pct": 5.472722161857897,
+        "spec_extrap_rel_pct": 2.1527359345340953,
+        "o2_iou_mean": 0.8767972845553269,
+        "o2_iou_median": 0.897390350877193,
+        "o2_chamfer_mean": 0.03557001845220938,
+        "perim_mae": 0.08082290820067183,
+        "iso_mae": 0.022561805020970188,
+        "genus_acc": 0.9861111111111112,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.8488958768657264,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8194744334247549,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.8794544000013516,
+            "genus_acc": 0.9166666666666666
+          },
+          "fourier_star": {
+            "o2_iou": 0.9196238883027782,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8459302962804293,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9474048124569211,
+            "genus_acc": 1.0
+          }
+        }
+      },
+      "hf_cfm": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 0.24876282534701932,
+        "spec_median_rel_pct": 0.17824661597861943,
+        "spec_max_rel_pct": 0.4833272401769136,
+        "spec_extrap_rel_pct": 1.548991883276503,
+        "o2_iou_mean": 0.8842219894981103,
+        "o2_iou_median": 0.9004901497512736,
+        "o2_chamfer_mean": 0.03310086095838686,
+        "perim_mae": 0.08213041146117142,
+        "iso_mae": 0.01887002816158242,
+        "genus_acc": 0.9861111111111112,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.8456667960937508,
+            "genus_acc": 0.9166666666666666
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8275894999268445,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.9025941627682305,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9294717768331924,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8434681332319017,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9565415681347424,
+            "genus_acc": 1.0
+          }
+        }
+      }
+    },
+    "8": {
+      "weyl": {
+        "n": 72,
+        "area_mae": 0.8021278600122288,
+        "perim_mae": 12.938963978715513,
+        "iso_mae": 0.5501732966276952
+      },
+      "retrieval_knn": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 0.8655816989116879,
+        "spec_median_rel_pct": 0.6865457031487878,
+        "spec_max_rel_pct": 2.0050601455008548,
+        "spec_extrap_rel_pct": 1.022219993238556,
+        "o2_iou_mean": 0.9178719641984444,
+        "o2_iou_median": 0.9310737258782781,
+        "o2_chamfer_mean": 0.024259716907417808,
+        "perim_mae": 0.03706694460488983,
+        "iso_mae": 0.010196997194683383,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.9205972939624699,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8463447027668666,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.9296103531842527,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9474483473606329,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8688858498212059,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9943452380952381,
+            "genus_acc": 1.0
+          }
+        }
+      },
+      "detnet": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 6.744250383794831,
+        "spec_median_rel_pct": 4.5230527086927905,
+        "spec_max_rel_pct": 10.393646548080621,
+        "spec_extrap_rel_pct": 5.173553146936127,
+        "o2_iou_mean": 0.895137431586855,
+        "o2_iou_median": 0.9231376439632489,
+        "o2_chamfer_mean": 0.031009664821453994,
+        "perim_mae": 0.15409356546752273,
+        "iso_mae": 0.06912540487953288,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.8813789334876697,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8002798057594412,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.9243786963560819,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9340518339425801,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8793303904903741,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9514049294849823,
+            "genus_acc": 1.0
+          }
+        }
+      },
+      "ot_cfm": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 2.5427543369702676,
+        "spec_median_rel_pct": 1.8153784959294497,
+        "spec_max_rel_pct": 5.795218582828805,
+        "spec_extrap_rel_pct": 2.0655002561759543,
+        "o2_iou_mean": 0.8815439334035597,
+        "o2_iou_median": 0.8988552440435286,
+        "o2_chamfer_mean": 0.033698916202129496,
+        "perim_mae": 0.07378972961872739,
+        "iso_mae": 0.020057672169489362,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.8564452250862781,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8206171774804215,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.8911581574186651,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9246140047665529,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.845294458692611,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.95113457697683,
+            "genus_acc": 1.0
+          }
+        }
+      },
+      "hf_cfm": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 0.38207140979576054,
+        "spec_median_rel_pct": 0.27255663940915825,
+        "spec_max_rel_pct": 0.8442651418749663,
+        "spec_extrap_rel_pct": 1.2646807762234022,
+        "o2_iou_mean": 0.8882817996254652,
+        "o2_iou_median": 0.9065126050420168,
+        "o2_chamfer_mean": 0.0321559045026811,
+        "perim_mae": 0.06459943325354647,
+        "iso_mae": 0.015647906728259612,
+        "genus_acc": 0.9861111111111112,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.848635193917648,
+            "genus_acc": 0.9166666666666666
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8280392706186496,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.906213781574754,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9361069774834094,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8479185306598382,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9627770434984916,
+            "genus_acc": 1.0
+          }
+        }
+      }
+    },
+    "12": {
+      "weyl": {
+        "n": 72,
+        "area_mae": 0.32262246056408883,
+        "perim_mae": 5.799127245916844,
+        "iso_mae": 0.473826377213961
+      },
+      "retrieval_knn": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 0.8925129301330273,
+        "spec_median_rel_pct": 0.8001173471966581,
+        "spec_max_rel_pct": 2.330360289289361,
+        "spec_extrap_rel_pct": 0.9123853569368277,
+        "o2_iou_mean": 0.9235664215206651,
+        "o2_iou_median": 0.9394272033247504,
+        "o2_chamfer_mean": 0.022455736431809384,
+        "perim_mae": 0.03599260000558404,
+        "iso_mae": 0.010317095805039454,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.9260032239746793,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8707124323321476,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.9284100554196537,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9460194928365794,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8744588111033736,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9957945134575569,
+            "genus_acc": 1.0
+          }
+        }
+      },
+      "detnet": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 5.992751309468799,
+        "spec_median_rel_pct": 4.054678855956053,
+        "spec_max_rel_pct": 9.67974630577084,
+        "spec_extrap_rel_pct": 4.867140295350228,
+        "o2_iou_mean": 0.906850694300168,
+        "o2_iou_median": 0.9234028683181226,
+        "o2_chamfer_mean": 0.027757340552424806,
+        "perim_mae": 0.12997901961805733,
+        "iso_mae": 0.058938827994304846,
+        "genus_acc": 0.9861111111111112,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.8946232228374654,
+            "genus_acc": 0.9166666666666666
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8425343901041039,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.9270341240744155,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9375247401459713,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8792479868365124,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9601397018025382,
+            "genus_acc": 1.0
+          }
+        }
+      },
+      "ot_cfm": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 2.488435122412164,
+        "spec_median_rel_pct": 2.0744939419670807,
+        "spec_max_rel_pct": 6.198492882057291,
+        "spec_extrap_rel_pct": 1.9441022183248027,
+        "o2_iou_mean": 0.8806469118001298,
+        "o2_iou_median": 0.9019006498709161,
+        "o2_chamfer_mean": 0.034016084198197155,
+        "perim_mae": 0.06420058328321326,
+        "iso_mae": 0.018189780373372853,
+        "genus_acc": 0.9861111111111112,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.8390032954614468,
+            "genus_acc": 0.9166666666666666
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8203081933832848,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.8919541589472341,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9259238355790192,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8448910031903596,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9618009842394347,
+            "genus_acc": 1.0
+          }
+        }
+      },
+      "hf_cfm": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 0.4576743164409184,
+        "spec_median_rel_pct": 0.33005005322897757,
+        "spec_max_rel_pct": 1.1739260969701772,
+        "spec_extrap_rel_pct": 1.0294748807725724,
+        "o2_iou_mean": 0.8903169035694783,
+        "o2_iou_median": 0.9105237031521469,
+        "o2_chamfer_mean": 0.03146875922480599,
+        "perim_mae": 0.059755470930865834,
+        "iso_mae": 0.014773701388409369,
+        "genus_acc": 0.9861111111111112,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.8489070290377164,
+            "genus_acc": 0.9166666666666666
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8277259867422645,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.9048886661020362,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9387770144104746,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8499440926921779,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9716586324322005,
+            "genus_acc": 1.0
+          }
+        }
+      }
+    },
+    "16": {
+      "weyl": {
+        "n": 72,
+        "area_mae": 0.15786722880262863,
+        "perim_mae": 3.2154099458275116,
+        "iso_mae": 0.4244163677669197
+      },
+      "retrieval_knn": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 0.9246114455675984,
+        "spec_median_rel_pct": 0.8557887102897108,
+        "spec_max_rel_pct": 2.6086090371099493,
+        "spec_extrap_rel_pct": 0.8252838155112019,
+        "o2_iou_mean": 0.9269273110173388,
+        "o2_iou_median": 0.9353161322825578,
+        "o2_chamfer_mean": 0.021779234722666,
+        "perim_mae": 0.03780970741858342,
+        "iso_mae": 0.010887200974013016,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.9227275006755091,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.885843231274639,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.93024679120754,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9551391548015786,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8718126746872095,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9957945134575569,
+            "genus_acc": 1.0
+          }
+        }
+      },
+      "detnet": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 5.911145236143757,
+        "spec_median_rel_pct": 4.225616284253745,
+        "spec_max_rel_pct": 10.112880554323993,
+        "spec_extrap_rel_pct": 4.880386401423556,
+        "o2_iou_mean": 0.9077860800265074,
+        "o2_iou_median": 0.9198739604989605,
+        "o2_chamfer_mean": 0.027976579212088085,
+        "perim_mae": 0.13105452200921144,
+        "iso_mae": 0.06073036966440488,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.9057206338067041,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8395103426098388,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.9266988407784224,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.938789708038054,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8772258030622866,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.95877115186374,
+            "genus_acc": 1.0
+          }
+        }
+      },
+      "ot_cfm": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 2.4200169672247864,
+        "spec_median_rel_pct": 2.0429377904157797,
+        "spec_max_rel_pct": 6.455074666475643,
+        "spec_extrap_rel_pct": 1.800237611263904,
+        "o2_iou_mean": 0.8853650189055333,
+        "o2_iou_median": 0.8992753623188405,
+        "o2_chamfer_mean": 0.03280652342499715,
+        "perim_mae": 0.05888714822035274,
+        "iso_mae": 0.017151563849227933,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.8641566649502366,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8207819230373614,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.8920936444541027,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9270582101831583,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8464041530361269,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9616955177722138,
+            "genus_acc": 1.0
+          }
+        }
+      },
+      "hf_cfm": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 0.5256831811187416,
+        "spec_median_rel_pct": 0.4476336178246636,
+        "spec_max_rel_pct": 1.497307431575996,
+        "spec_extrap_rel_pct": 0.9711941274180859,
+        "o2_iou_mean": 0.8959476258505299,
+        "o2_iou_median": 0.9112765438125457,
+        "o2_chamfer_mean": 0.030236071215480234,
+        "perim_mae": 0.055552168532739366,
+        "iso_mae": 0.013861898968413909,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.877587951214779,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.829983323213039,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.9062818143572305,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9410028071798804,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8499848707384613,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9708449883997897,
+            "genus_acc": 1.0
+          }
+        }
+      }
+    },
+    "24": {
+      "weyl": {
+        "n": 72,
+        "area_mae": 0.15342619835192248,
+        "perim_mae": 3.0853720480312004,
+        "iso_mae": 0.4247728527040641
+      },
+      "retrieval_knn": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 0.8621960347556591,
+        "spec_median_rel_pct": 0.8045398245996082,
+        "spec_max_rel_pct": 2.736982343818288,
+        "spec_extrap_rel_pct": 0.7390203085116832,
+        "o2_iou_mean": 0.924169894704627,
+        "o2_iou_median": 0.9443428021184401,
+        "o2_chamfer_mean": 0.022420903301254624,
+        "perim_mae": 0.03626284196026657,
+        "iso_mae": 0.009917205319291324,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.9247075088403581,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8730375797392195,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.9358158713194814,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9432991836164842,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8730893489358218,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9950698757763975,
+            "genus_acc": 1.0
+          }
+        }
+      },
+      "detnet": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 5.512683476469618,
+        "spec_median_rel_pct": 3.9992909179253022,
+        "spec_max_rel_pct": 9.801659098360373,
+        "spec_extrap_rel_pct": 4.745458974786915,
+        "o2_iou_mean": 0.9100964886330488,
+        "o2_iou_median": 0.924921656019634,
+        "o2_chamfer_mean": 0.027553497926850343,
+        "perim_mae": 0.12592480885268084,
+        "iso_mae": 0.05779129167010923,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.906118582671737,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8406356292401558,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.9270145767629753,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9385653855262457,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8784609554198598,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9697838021773205,
+            "genus_acc": 1.0
+          }
+        }
+      },
+      "ot_cfm": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 2.2506968417769144,
+        "spec_median_rel_pct": 2.008471188976463,
+        "spec_max_rel_pct": 6.602343221204696,
+        "spec_extrap_rel_pct": 1.6895461716213311,
+        "o2_iou_mean": 0.8852649349815895,
+        "o2_iou_median": 0.9000919995753867,
+        "o2_chamfer_mean": 0.03268966717619862,
+        "perim_mae": 0.058440249547501794,
+        "iso_mae": 0.017195007686726896,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.8637442061480597,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8230405312186423,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.8912551877478373,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9273341559790987,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8450523507669563,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9611631780289436,
+            "genus_acc": 1.0
+          }
+        }
+      },
+      "hf_cfm": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 0.5834469861002548,
+        "spec_median_rel_pct": 0.5163571769362113,
+        "spec_max_rel_pct": 1.8494405680844515,
+        "spec_extrap_rel_pct": 0.8460921402568921,
+        "o2_iou_mean": 0.8952139048621436,
+        "o2_iou_median": 0.9093137254901961,
+        "o2_chamfer_mean": 0.029888797835639316,
+        "perim_mae": 0.05384719725312598,
+        "iso_mae": 0.013706266825546364,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.8772041636208755,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.827752194924098,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.9057299621370546,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9406043045102134,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8469177119223551,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9730750920582648,
+            "genus_acc": 1.0
+          }
+        }
+      }
+    },
+    "32": {
+      "weyl": {
+        "n": 72,
+        "area_mae": 0.19536056277805366,
+        "perim_mae": 3.9420153114220113,
+        "iso_mae": 0.49032836280726877
+      },
+      "retrieval_knn": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 0.8287262825100943,
+        "spec_median_rel_pct": 0.7910249803254025,
+        "spec_max_rel_pct": 2.846719710059899,
+        "spec_extrap_rel_pct": NaN,
+        "o2_iou_mean": 0.9197895419049351,
+        "o2_iou_median": 0.9443428021184401,
+        "o2_chamfer_mean": 0.02339475788141691,
+        "perim_mae": 0.04076961204341298,
+        "iso_mae": 0.011331567427440356,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.9199863379116281,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.853954899351303,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.940301906093718,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9437526382733519,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8651281157623436,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9956133540372671,
+            "genus_acc": 1.0
+          }
+        }
+      },
+      "detnet": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 5.305853874659445,
+        "spec_median_rel_pct": 3.9012158553716163,
+        "spec_max_rel_pct": 9.760900881128071,
+        "spec_extrap_rel_pct": NaN,
+        "o2_iou_mean": 0.9091714611586084,
+        "o2_iou_median": 0.9196109723076118,
+        "o2_chamfer_mean": 0.02737116420450965,
+        "perim_mae": 0.12429470762188778,
+        "iso_mae": 0.05728066062452091,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.9056123857092754,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8369955597404561,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.9280217192739477,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9383692831328386,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8767818246394482,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9692479944556837,
+            "genus_acc": 1.0
+          }
+        }
+      },
+      "ot_cfm": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 2.1020998428266715,
+        "spec_median_rel_pct": 1.8586316999420835,
+        "spec_max_rel_pct": 6.660277212578906,
+        "spec_extrap_rel_pct": NaN,
+        "o2_iou_mean": 0.8855887319250673,
+        "o2_iou_median": 0.9020032869897392,
+        "o2_chamfer_mean": 0.032527815839357314,
+        "perim_mae": 0.06064825871301527,
+        "iso_mae": 0.01732219669061783,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.8631658614076415,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8229472214473074,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.8911518438682943,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9280712441100282,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.846799257140408,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9613969635767243,
+            "genus_acc": 1.0
+          }
+        }
+      },
+      "hf_cfm": {
+        "n": 72,
+        "solve_rate": 1.0,
+        "spec_mean_rel_pct": 0.6036577137880345,
+        "spec_median_rel_pct": 0.5629752609741049,
+        "spec_max_rel_pct": 2.0415793252844807,
+        "spec_extrap_rel_pct": NaN,
+        "o2_iou_mean": 0.8950810464028451,
+        "o2_iou_median": 0.904404722498069,
+        "o2_chamfer_mean": 0.030044604102350287,
+        "perim_mae": 0.053047228581728376,
+        "iso_mae": 0.013478917924836242,
+        "genus_acc": 1.0,
+        "per_family": {
+          "annulus_hole": {
+            "o2_iou": 0.8749245933943265,
+            "genus_acc": 1.0
+          },
+          "capsule_arch": {
+            "o2_iou": 0.8284654066096325,
+            "genus_acc": 1.0
+          },
+          "convex_polygon": {
+            "o2_iou": 0.9056522763420053,
+            "genus_acc": 1.0
+          },
+          "fourier_star": {
+            "o2_iou": 0.9428169822911373,
+            "genus_acc": 1.0
+          },
+          "nonconvex_polygon": {
+            "o2_iou": 0.8463013219235352,
+            "genus_acc": 1.0
+          },
+          "superellipse": {
+            "o2_iou": 0.9723256978564336,
+            "genus_acc": 1.0
+          }
+        }
+      }
+    }
+  },
+  "gww_posterior": {
+    "circle": {
+      "det_iou_target": 0.9913793103448276,
+      "det_spec_err_pct": 3.160464943743318,
+      "cfm_iou_mean": 0.9826785784445332,
+      "cfm_iou_best": 0.9913793103448276,
+      "cfm_spec_err_mean_pct": 1.4393791352341647,
+      "cfm_diversity": 0.017950215952806547,
+      "cfm_n_modes": 1,
+      "hf_iou_mean": 0.9767573139603377,
+      "hf_iou_best": 0.9827213822894169,
+      "hf_spec_err_mean_pct": 1.0289609171710663,
+      "hf_diversity": 0.0165585415180316,
+      "hf_n_modes": 1
+    },
+    "rectangle_2x1": {
+      "det_iou_target": 0.9310344827586207,
+      "det_spec_err_pct": 4.590905727223824,
+      "cfm_iou_mean": 0.8737410951414892,
+      "cfm_iou_best": 0.9359504132231405,
+      "cfm_spec_err_mean_pct": 2.9254473340241103,
+      "cfm_diversity": 0.08049653297280068,
+      "cfm_n_modes": 1,
+      "hf_iou_mean": 0.8997166143186704,
+      "hf_iou_best": 0.9399585921325052,
+      "hf_spec_err_mean_pct": 0.6629312707226087,
+      "hf_diversity": 0.0937295397823964,
+      "hf_n_modes": 1
+    },
+    "l_shape": {
+      "det_iou_target": 0.8359683794466403,
+      "det_spec_err_pct": 7.086810669341277,
+      "cfm_iou_mean": 0.8606961934414157,
+      "cfm_iou_best": 0.8945147679324894,
+      "cfm_spec_err_mean_pct": 3.7122899649093952,
+      "cfm_diversity": 0.08046742326959444,
+      "cfm_n_modes": 1,
+      "hf_iou_mean": 0.8769916028069332,
+      "hf_iou_best": 0.9191489361702128,
+      "hf_spec_err_mean_pct": 1.0476782769532318,
+      "hf_diversity": 0.08830525518673193,
+      "hf_n_modes": 1
+    },
+    "annulus": {
+      "det_iou_target": 0.9247967479674797,
+      "det_spec_err_pct": 8.958515207119651,
+      "cfm_iou_mean": 0.8856901701814898,
+      "cfm_iou_best": 0.9361702127659575,
+      "cfm_spec_err_mean_pct": 4.56078822977569,
+      "cfm_diversity": 0.09697236283300037,
+      "cfm_n_modes": 1,
+      "hf_iou_mean": 0.9232238468502089,
+      "hf_iou_best": 0.9445628997867804,
+      "hf_spec_err_mean_pct": 0.4543290621653981,
+      "hf_diversity": 0.06531787339103756,
+      "hf_n_modes": 1
+    },
+    "gww_a": {
+      "det_iou_target": 0.6843033509700176,
+      "det_spec_err_pct": 18.94179734858073,
+      "cfm_iou_mean": 0.6200924751414165,
+      "cfm_iou_best": 0.6866791744840526,
+      "cfm_spec_err_mean_pct": 4.262249035458876,
+      "cfm_diversity": 0.37833121655543056,
+      "cfm_n_modes": 9,
+      "hf_iou_mean": 0.6259580341802745,
+      "hf_iou_best": 0.7075471698113207,
+      "hf_spec_err_mean_pct": 1.6169526282051823,
+      "hf_diversity": 0.36843158882048654,
+      "hf_n_modes": 9,
+      "twin_o2_iou": 0.7164461247637051,
+      "det_iou_twin": 0.6914893617021277,
+      "cfm_iou_twin_best": 0.7028571428571428,
+      "hf_iou_twin_best": 0.7051039697542533
+    },
+    "empirical_collision": {
+      "det_iou_target": 0.671304347826087,
+      "det_spec_err_pct": 15.345434738130914,
+      "cfm_iou_mean": 0.6418523182629216,
+      "cfm_iou_best": 0.8088531187122736,
+      "cfm_spec_err_mean_pct": 2.7830922397640827,
+      "cfm_diversity": 0.2991946695901976,
+      "cfm_n_modes": 3,
+      "hf_iou_mean": 0.652574835976853,
+      "hf_iou_best": 0.8441295546558705,
+      "hf_spec_err_mean_pct": 0.8592982334575361,
+      "hf_diversity": 0.29149897526934876,
+      "hf_n_modes": 4,
+      "twin_o2_iou": 0.40902021772939345,
+      "det_iou_twin": 0.5078616352201258,
+      "cfm_iou_twin_best": 0.5470085470085471,
+      "hf_iou_twin_best": 0.5417376490630323
+    }
+  },
+  "guidance_ablation": {
+    "cfg_1.0": {
+      "n": 36,
+      "solve_rate": 1.0,
+      "spec_mean_rel_pct": 2.4087685054478203,
+      "spec_median_rel_pct": 2.12891693587849,
+      "spec_max_rel_pct": 7.481192719491888,
+      "spec_extrap_rel_pct": NaN,
+      "o2_iou_mean": 0.8738686488479945,
+      "o2_iou_median": 0.9004298372068493,
+      "o2_chamfer_mean": 0.03655057988581314,
+      "perim_mae": 0.07434353374247372,
+      "iso_mae": 0.022902357882752303,
+      "genus_acc": 0.9722222222222222,
+      "per_family": {
+        "annulus_hole": {
+          "o2_iou": 0.8134831697728488,
+          "genus_acc": 0.8333333333333334
+        },
+        "capsule_arch": {
+          "o2_iou": 0.8041305177076401,
+          "genus_acc": 1.0
+        },
+        "convex_polygon": {
+          "o2_iou": 0.9055438033860387,
+          "genus_acc": 1.0
+        },
+        "fourier_star": {
+          "o2_iou": 0.9366487950261119,
+          "genus_acc": 1.0
+        },
+        "nonconvex_polygon": {
+          "o2_iou": 0.8368694424180475,
+          "genus_acc": 1.0
+        },
+        "superellipse": {
+          "o2_iou": 0.9465361647772803,
+          "genus_acc": 1.0
+        }
+      }
+    },
+    "cfg_1.5": {
+      "n": 36,
+      "solve_rate": 1.0,
+      "spec_mean_rel_pct": 2.3558493413574464,
+      "spec_median_rel_pct": 1.8789647796247546,
+      "spec_max_rel_pct": 7.029209609379521,
+      "spec_extrap_rel_pct": NaN,
+      "o2_iou_mean": 0.8755516086589611,
+      "o2_iou_median": 0.8956053295675938,
+      "o2_chamfer_mean": 0.03618168338027314,
+      "perim_mae": 0.06538285842604946,
+      "iso_mae": 0.018379530929662515,
+      "genus_acc": 0.9722222222222222,
+      "per_family": {
+        "annulus_hole": {
+          "o2_iou": 0.7991761446683273,
+          "genus_acc": 0.8333333333333334
+        },
+        "capsule_arch": {
+          "o2_iou": 0.8049189496856896,
+          "genus_acc": 1.0
+        },
+        "convex_polygon": {
+          "o2_iou": 0.9133661138254644,
+          "genus_acc": 1.0
+        },
+        "fourier_star": {
+          "o2_iou": 0.9413045159443492,
+          "genus_acc": 1.0
+        },
+        "nonconvex_polygon": {
+          "o2_iou": 0.8392656821141581,
+          "genus_acc": 1.0
+        },
+        "superellipse": {
+          "o2_iou": 0.9552782457157779,
+          "genus_acc": 1.0
+        }
+      }
+    },
+    "cfg_2.5": {
+      "n": 36,
+      "solve_rate": 1.0,
+      "spec_mean_rel_pct": 2.6329717103179693,
+      "spec_median_rel_pct": 2.0919086620078735,
+      "spec_max_rel_pct": 7.831643441924046,
+      "spec_extrap_rel_pct": NaN,
+      "o2_iou_mean": 0.8699718932238261,
+      "o2_iou_median": 0.8989600649308374,
+      "o2_chamfer_mean": 0.037189431590413644,
+      "perim_mae": 0.10415038087054271,
+      "iso_mae": 0.021162351228964767,
+      "genus_acc": 0.9722222222222222,
+      "per_family": {
+        "annulus_hole": {
+          "o2_iou": 0.7603056332501787,
+          "genus_acc": 0.8333333333333334
+        },
+        "capsule_arch": {
+          "o2_iou": 0.7968982153502017,
+          "genus_acc": 1.0
+        },
+        "convex_polygon": {
+          "o2_iou": 0.915708161545267,
+          "genus_acc": 1.0
+        },
+        "fourier_star": {
+          "o2_iou": 0.9367732405726962,
+          "genus_acc": 1.0
+        },
+        "nonconvex_polygon": {
+          "o2_iou": 0.8487177774453482,
+          "genus_acc": 1.0
+        },
+        "superellipse": {
+          "o2_iou": 0.9614283311792645,
+          "genus_acc": 1.0
+        }
+      }
+    },
+    "hf_iters_0": {
+      "n": 36,
+      "solve_rate": 1.0,
+      "spec_mean_rel_pct": 2.33761997033542,
+      "spec_median_rel_pct": 1.8794509323042865,
+      "spec_max_rel_pct": 7.038724556098668,
+      "spec_extrap_rel_pct": NaN,
+      "o2_iou_mean": 0.8764262209948508,
+      "o2_iou_median": 0.8964957026812697,
+      "o2_chamfer_mean": 0.03589918358559934,
+      "perim_mae": 0.06396230794641193,
+      "iso_mae": 0.018301192157178667,
+      "genus_acc": 0.9722222222222222,
+      "per_family": {
+        "annulus_hole": {
+          "o2_iou": 0.7987584590230203,
+          "genus_acc": 0.8333333333333334
+        },
+        "capsule_arch": {
+          "o2_iou": 0.8065333648103324,
+          "genus_acc": 1.0
+        },
+        "convex_polygon": {
+          "o2_iou": 0.9136636018346337,
+          "genus_acc": 1.0
+        },
+        "fourier_star": {
+          "o2_iou": 0.9413926614205135,
+          "genus_acc": 1.0
+        },
+        "nonconvex_polygon": {
+          "o2_iou": 0.8427607562167981,
+          "genus_acc": 1.0
+        },
+        "superellipse": {
+          "o2_iou": 0.9554484826638078,
+          "genus_acc": 1.0
+        }
+      }
+    },
+    "hf_iters_15": {
+      "n": 36,
+      "solve_rate": 1.0,
+      "spec_mean_rel_pct": 0.6255646665427715,
+      "spec_median_rel_pct": 0.5233623097917796,
+      "spec_max_rel_pct": 2.1749235745921496,
+      "spec_extrap_rel_pct": NaN,
+      "o2_iou_mean": 0.8851343261026309,
+      "o2_iou_median": 0.9039748953974895,
+      "o2_chamfer_mean": 0.03262237072858469,
+      "perim_mae": 0.05359717242477881,
+      "iso_mae": 0.013867667809135639,
+      "genus_acc": 0.9722222222222222,
+      "per_family": {
+        "annulus_hole": {
+          "o2_iou": 0.8128422120784181,
+          "genus_acc": 0.8333333333333334
+        },
+        "capsule_arch": {
+          "o2_iou": 0.817959235354885,
+          "genus_acc": 1.0
+        },
+        "convex_polygon": {
+          "o2_iou": 0.9200190549233599,
+          "genus_acc": 1.0
+        },
+        "fourier_star": {
+          "o2_iou": 0.9433954485948663,
+          "genus_acc": 1.0
+        },
+        "nonconvex_polygon": {
+          "o2_iou": 0.8499725685262521,
+          "genus_acc": 1.0
+        },
+        "superellipse": {
+          "o2_iou": 0.9666174371380043,
+          "genus_acc": 1.0
+        }
+      }
+    },
+    "hf_iters_35": {
+      "n": 36,
+      "solve_rate": 1.0,
+      "spec_mean_rel_pct": 0.47373841231476155,
+      "spec_median_rel_pct": 0.38115612855826936,
+      "spec_max_rel_pct": 1.6483392612227081,
+      "spec_extrap_rel_pct": NaN,
+      "o2_iou_mean": 0.8884262073157811,
+      "o2_iou_median": 0.9051104732080724,
+      "o2_chamfer_mean": 0.03179105825950643,
+      "perim_mae": 0.05612571884373759,
+      "iso_mae": 0.014293510449058806,
+      "genus_acc": 0.9722222222222222,
+      "per_family": {
+        "annulus_hole": {
+          "o2_iou": 0.8188551757619621,
+          "genus_acc": 0.8333333333333334
+        },
+        "capsule_arch": {
+          "o2_iou": 0.821545344018887,
+          "genus_acc": 1.0
+        },
+        "convex_polygon": {
+          "o2_iou": 0.9219429629193424,
+          "genus_acc": 1.0
+        },
+        "fourier_star": {
+          "o2_iou": 0.9437874771269229,
+          "genus_acc": 1.0
+        },
+        "nonconvex_polygon": {
+          "o2_iou": 0.8554546933743162,
+          "genus_acc": 1.0
+        },
+        "superellipse": {
+          "o2_iou": 0.9689715906932568,
+          "genus_acc": 1.0
+        }
+      }
+    }
+  }
+}
