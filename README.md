@@ -1,7 +1,10 @@
 # kacflow
 
-**Can a flow model hear the shape of a drum?**
-Inverse spectral geometry over 2D signed distance fields using **Optimal Transport Conditional Flow Matching (OT-CFM)**, a **variable-$K$ Spectral Transformer**, and **exact discrete Hellmann–Feynman guidance**—evaluated by re-solving every generated shape from scratch with a verified PDE eigensolver.
+**Can a model hear the shape of a drum?**
+
+A drum's shape sets the frequencies it plays. This project goes the other way and rebuilds the shape from 32 frequencies. Some different shapes sound exactly alike, so the model draws several answers instead of blurring them into one. Every answer is checked by solving for its frequencies again from scratch.
+
+Under the hood: flow matching, a transformer that reads the frequencies, and guidance from a differentiable physics solver.
 
 ![CI](https://github.com/solomonriaz/kacflow/actions/workflows/ci.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
